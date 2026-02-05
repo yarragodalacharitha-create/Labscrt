@@ -1,8 +1,9 @@
 {
   "name": "lab15-final",
-  "homepage": "https://yarragodalacharitha-create.github.io/lab15-final",
   "version": "0.1.0",
   "private": true,
+  "homepage": " https://yarragodalacharitha-create.github.io/Labscrt",
+
   "dependencies": {
     "@testing-library/dom": "^10.4.1",
     "@testing-library/jest-dom": "^6.9.1",
