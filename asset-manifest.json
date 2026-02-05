@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Labscrt/static/css/main.7f83d9ef.css",
+    "main.js": "/Labscrt/static/js/main.8b363968.js",
+    "static/js/453.7a574fce.chunk.js": "/Labscrt/static/js/453.7a574fce.chunk.js",
+    "index.html": "/Labscrt/index.html",
+    "main.7f83d9ef.css.map": "/Labscrt/static/css/main.7f83d9ef.css.map",
+    "main.8b363968.js.map": "/Labscrt/static/js/main.8b363968.js.map",
+    "453.7a574fce.chunk.js.map": "/Labscrt/static/js/453.7a574fce.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7f83d9ef.css",
+    "static/js/main.8b363968.js"
+  ]
+}
